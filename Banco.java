@@ -53,5 +53,6 @@ public class Banco {
         }
 
         System.out.println("Hombres: " + conthombre + " Mujeres: " + contmujer + " Niños: " + contniño + " Niñas: " + contniña + " Adolescentes: " + contadolesente + " Adolescentes mujeres: " + contadolesentemujer + " Adultos jovenes: " + contadultojoven + " Adultas jovenes: " + contadultajoven + " Adulto: " + contAdulto + " Adulta: " + contAdulta + " Adultos mayores: " + contadultomayor + " Adultas mayores: " + contadultamayor);
+        
     }
 }
